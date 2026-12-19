@@ -1,0 +1,10 @@
+build/
+*.exe
+*.o
+*.obj
+*.gch
+*.out
+autograder
+mylexertests
+*_compiled/
+*.vm
